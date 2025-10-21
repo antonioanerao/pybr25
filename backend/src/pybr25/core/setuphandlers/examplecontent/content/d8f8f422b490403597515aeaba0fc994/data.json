@@ -1,0 +1,39 @@
+{
+  "@id": "/transcreveai.png",
+  "@type": "Image",
+  "UID": "d8f8f422b490403597515aeaba0fc994",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2025-10-21T18:42:14+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": null,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "transcreveai.png",
+  "image": {
+    "blob_path": "d8f8f422b490403597515aeaba0fc994/image/transcreveai.png",
+    "content-type": "image/png",
+    "filename": "transcreveai.png",
+    "height": 520,
+    "size": 44487,
+    "width": 902
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2025-10-21T18:42:14+00:00",
+  "review_state": null,
+  "rights": "",
+  "subjects": [],
+  "title": "transcreveai.png",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

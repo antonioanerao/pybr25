@@ -2,38 +2,36 @@
   "@id": "/Plone",
   "@type": "Plone Site",
   "UID": "plone_site_root",
+  "accent_color": null,
+  "accent_foreground_color": null,
   "allow_discussion": null,
   "blocks": {
-    "47c92ffe-c201-493c-97c9-a2d4e0beab69": {
+    "325bbec5-2560-4a0c-8635-c24f7a547081": {
       "@type": "slate",
-      "plaintext": "Plone is a powerful content management system built on a rock-solid application stack written in the Python and JavaScript programming languages.",
+      "plaintext": "Mais do que desenvolver ferramentas ou otimizar processos, nosso prop\u00f3sito \u00e9 transformar a cultura institucional, estimulando novas formas de pensar, agir e se relacionar com a sociedade. Atuamos como um espa\u00e7o de experimenta\u00e7\u00e3o, aprendizado cont\u00ednuo e constru\u00e7\u00e3o conjunta, com o objetivo de tornar o Minist\u00e9rio P\u00fablico mais eficiente, acess\u00edvel e conectado com as necessidades reais dos cidad\u00e3os.",
+      "styles": {},
+      "theme": "default",
       "value": [
         {
           "children": [
             {
-              "text": "Plone is a powerful content management system built on a rock-solid application stack written in the "
-            },
+              "text": "Mais do que desenvolver ferramentas ou otimizar processos, nosso prop\u00f3sito \u00e9 transformar a cultura institucional, estimulando novas formas de pensar, agir e se relacionar com a sociedade. Atuamos como um espa\u00e7o de experimenta\u00e7\u00e3o, aprendizado cont\u00ednuo e constru\u00e7\u00e3o conjunta, com o objetivo de tornar o Minist\u00e9rio P\u00fablico mais eficiente, acess\u00edvel e conectado com as necessidades reais dos cidad\u00e3os."
+            }
+          ],
+          "type": "p"
+        }
+      ]
+    },
+    "47c92ffe-c201-493c-97c9-a2d4e0beab69": {
+      "@type": "slate",
+      "plaintext": "O SeringalLab \u00e9 o laborat\u00f3rio de inova\u00e7\u00e3o do Minist\u00e9rio P\u00fablico do Estado do Acre. Nossa miss\u00e3o \u00e9 criar solu\u00e7\u00f5es inovadoras de forma colaborativa, reunindo pessoas, ideias e tecnologias para enfrentar os desafios do servi\u00e7o p\u00fablico com criatividade e estrat\u00e9gia.",
+      "styles": {},
+      "theme": "default",
+      "value": [
+        {
+          "children": [
             {
-              "children": [
-                {
-                  "text": "Python"
-                }
-              ],
-              "type": "em"
-            },
-            {
-              "text": " and "
-            },
-            {
-              "children": [
-                {
-                  "text": "JavaScript"
-                }
-              ],
-              "type": "em"
-            },
-            {
-              "text": " programming languages."
+              "text": "O SeringalLab \u00e9 o laborat\u00f3rio de inova\u00e7\u00e3o do Minist\u00e9rio P\u00fablico do Estado do Acre. Nossa miss\u00e3o \u00e9 criar solu\u00e7\u00f5es inovadoras de forma colaborativa, reunindo pessoas, ideias e tecnologias para enfrentar os desafios do servi\u00e7o p\u00fablico com criatividade e estrat\u00e9gia."
             }
           ],
           "type": "p"
@@ -43,183 +41,30 @@
     "5f31e9e4-173f-4ec1-ab48-64e9e2789b76": {
       "@type": "title"
     },
-    "68357972-bd25-47e2-a098-c7932a923182": {
+    "bfb40c49-450c-4a1e-be8a-fc06457ba33f": {
       "@type": "image",
-      "alt": "Plone Foundation Logo",
-      "href": [
-        {
-          "@id": "https://plone.org/foundation",
-          "title": "plone.org/foundation"
-        }
-      ],
+      "align": "center",
+      "alt": "",
       "image_field": "image",
-      "url": "resolveuid/a58ccead718140c1baa98d43595fc3e6"
-    },
-    "ae41d44d-c4b1-426c-acf6-2e28cb9a97a0": {
-      "@type": "slate",
-      "plaintext": "Find out more about Plone",
-      "value": [
-        {
-          "children": [
-            {
-              "text": "Find out more about Plone"
-            }
-          ],
-          "type": "h3"
+      "size": "l",
+      "styles": {
+        "blockWidth:noprefix": {
+          "--block-width": "var(--narrow-container-width)"
         }
-      ]
-    },
-    "d9707a27-2565-4d7d-9daa-6c61d60ce8fd": {
-      "@type": "slate",
-      "plaintext": " The features of Plone   Plone Documentation   Plone Training   Plone Community Forum   Add-ons for Plone (backend)   Add-ons for Volto (frontend) ",
-      "value": [
-        {
-          "children": [
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "The features of Plone"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://plone.org/why-plone/features"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Plone Documentation"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://docs.plone.org/"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Plone Training"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://training.plone.org/"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Plone Community Forum"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://community.plone.org/"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Add-ons for Plone (backend)"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://github.com/collective/awesome-plone#readme"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            },
-            {
-              "children": [
-                {
-                  "text": ""
-                },
-                {
-                  "children": [
-                    {
-                      "text": "Add-ons for Volto (frontend)"
-                    }
-                  ],
-                  "data": {
-                    "url": "https://github.com/collective/awesome-volto#readme"
-                  },
-                  "type": "link"
-                },
-                {
-                  "text": ""
-                }
-              ],
-              "type": "li"
-            }
-          ],
-          "type": "ul"
-        }
-      ]
+      },
+      "theme": "default",
+      "url": "resolveuid/e0f5e14811d04fe580ede50b0a97fa16"
     },
     "e5ace182-3746-472c-ad81-696425a2b161": {
       "@type": "slate",
-      "plaintext": "Welcome to your new Plone site!",
+      "plaintext": "Gera\u00e7\u00e3o de Solu\u00e7\u00f5es Inovadoras\npara melhorar as atividades meio e fim.",
+      "styles": {},
+      "theme": "default",
       "value": [
         {
           "children": [
             {
-              "text": "Welcome to your new Plone site!"
+              "text": "Gera\u00e7\u00e3o de Solu\u00e7\u00f5es Inovadoras\npara melhorar as atividades meio e fim."
             }
           ],
           "type": "h2"
@@ -231,11 +76,18 @@
     "items": [
       "5f31e9e4-173f-4ec1-ab48-64e9e2789b76",
       "e5ace182-3746-472c-ad81-696425a2b161",
-      "ae41d44d-c4b1-426c-acf6-2e28cb9a97a0",
       "47c92ffe-c201-493c-97c9-a2d4e0beab69",
-      "d9707a27-2565-4d7d-9daa-6c61d60ce8fd",
-      "68357972-bd25-47e2-a098-c7932a923182"
+      "325bbec5-2560-4a0c-8635-c24f7a547081",
+      "bfb40c49-450c-4a1e-be8a-fc06457ba33f"
     ]
+  },
+  "complementary_logo": {
+    "blob_path": "plone_site_root/complementary_logo/logo_seringallab_transparente.png",
+    "content-type": "image/png",
+    "filename": "logo_seringallab_transparente.png",
+    "height": 58,
+    "size": 7537,
+    "width": 262
   },
   "contributors": [],
   "creators": [
@@ -243,25 +95,82 @@
   ],
   "description": "",
   "effective": null,
-  "exclude_from_nav": false,
   "expires": null,
   "exportimport.constrains": {},
   "exportimport.conversation": [],
-  "exportimport.versions": {},
+  "footer_address": null,
+  "footer_colophon_text": null,
+  "footer_column_left": [],
+  "footer_column_left_header": null,
+  "footer_column_middle": [],
+  "footer_column_middle_header": null,
+  "footer_column_right": [],
+  "footer_column_right_header": "Rua Marechal Deodoro, 472, Centro - CEP: 69.900-333",
+  "footer_links": [],
+  "footer_logo": {
+    "blob_path": "plone_site_root/footer_logo/logo_seringallab_transparente.png",
+    "content-type": "image/png",
+    "filename": "logo_seringallab_transparente.png",
+    "height": 58,
+    "size": 7537,
+    "width": 262
+  },
+  "footer_logos": [],
+  "footer_logos_container_width": "default",
+  "footer_logos_size": "s",
+  "has_fat_menu": true,
+  "has_intranet_header": false,
+  "header_actions": [
+    {
+      "@id": "c27a3cc0-8288-4470-a029-3db03bc88b7c",
+      "href": [
+        {
+          "@id": "resolveuid/b13ac6b6ae3342cc92a1db11073c181d",
+          "@type": "Image",
+          "Description": "",
+          "Title": "seringallab-sobrenos.png",
+          "title": "seringallab-sobrenos.png"
+        }
+      ],
+      "title": "SeringalLab"
+    }
+  ],
   "id": "Plone",
+  "intranet_flag": null,
   "is_folderish": true,
-  "items_total": 0,
+  "items_total": 7,
   "language": "##DEFAULT##",
+  "layout": "document_view",
   "lock": {
     "locked": false,
     "stealable": true
   },
-  "parent": {},
+  "logo": {
+    "blob_path": "plone_site_root/logo/logo-seringallab-linkedin.jpg",
+    "content-type": "image/png",
+    "filename": "logo-seringallab-linkedin.jpg",
+    "height": 96,
+    "size": 47741,
+    "width": 346
+  },
+  "post_footer_logo": {
+    "blob_path": "plone_site_root/post_footer_logo/mpac_logo.png",
+    "content-type": "image/png",
+    "filename": "mpac_logo.png",
+    "height": 307,
+    "size": 58522,
+    "width": 1137
+  },
+  "post_footer_logo_link": "https://mpac.mp.br",
+  "primary_foreground_color": null,
   "review_state": null,
   "rights": "",
+  "secondary_color": "#014c4b",
+  "secondary_foreground_color": "#ffffff",
   "subjects": [],
-  "table_of_contents": null,
-  "title": "Project Title",
+  "title": "SeringalLab",
   "type_title": "Plone Site",
-  "workflow_history": {}
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
 }

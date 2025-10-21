@@ -1,15 +1,100 @@
 {
   "__version__": "1.0.0",
   "_blob_files_": [
-    "a58ccead718140c1baa98d43595fc3e6/image/plone-foundation.png"
+    "plone_site_root/logo/logo-seringallab-linkedin.jpg",
+    "plone_site_root/complementary_logo/logo_seringallab_transparente.png",
+    "plone_site_root/footer_logo/logo_seringallab_transparente.png",
+    "plone_site_root/post_footer_logo/mpac_logo.png",
+    "a58ccead718140c1baa98d43595fc3e6/image/plone-foundation.png",
+    "b13ac6b6ae3342cc92a1db11073c181d/image/seringallab-sobrenos.png",
+    "fc2e60e67e6c498c868567975db5d2f9/image/logo-seringal-topo.png",
+    "52ef0616281d42d39d03165308342922/image/seringallab-background.jpg",
+    "d0d09b46bcc04110a7ccee841446ba63/image/seringallab-background.jpg",
+    "d8f8f422b490403597515aeaba0fc994/image/transcreveai.png",
+    "e0f5e14811d04fe580ede50b0a97fa16/image/seringallab-sobrenos.png"
   ],
   "_data_files_": [
     "plone_site_root/data.json",
     "a720393b3c0240e5bd27c43fcd2cfd1e/data.json",
-    "a58ccead718140c1baa98d43595fc3e6/data.json"
+    "a58ccead718140c1baa98d43595fc3e6/data.json",
+    "fc2e60e67e6c498c868567975db5d2f9/data.json",
+    "d0d09b46bcc04110a7ccee841446ba63/data.json",
+    "52ef0616281d42d39d03165308342922/data.json",
+    "e0f5e14811d04fe580ede50b0a97fa16/data.json",
+    "b13ac6b6ae3342cc92a1db11073c181d/data.json",
+    "d8f8f422b490403597515aeaba0fc994/data.json"
   ],
   "default_page": {},
+  "local_permissions": {
+    "52ef0616281d42d39d03165308342922": {},
+    "a58ccead718140c1baa98d43595fc3e6": {},
+    "a720393b3c0240e5bd27c43fcd2cfd1e": {},
+    "b13ac6b6ae3342cc92a1db11073c181d": {},
+    "d0d09b46bcc04110a7ccee841446ba63": {},
+    "d8f8f422b490403597515aeaba0fc994": {},
+    "e0f5e14811d04fe580ede50b0a97fa16": {},
+    "fc2e60e67e6c498c868567975db5d2f9": {},
+    "plone_site_root": {
+      "Add portal member": {
+        "acquire": false,
+        "roles": [
+          "Manager",
+          "Site Administrator",
+          "Owner"
+        ]
+      },
+      "Content rules: Manage rules": {
+        "acquire": false,
+        "roles": [
+          "Manager",
+          "Site Administrator"
+        ]
+      },
+      "Set own password": {
+        "acquire": false,
+        "roles": [
+          "Authenticated",
+          "Manager",
+          "Site Administrator"
+        ]
+      },
+      "Set own properties": {
+        "acquire": false,
+        "roles": [
+          "Authenticated",
+          "Manager",
+          "Site Administrator"
+        ]
+      },
+      "Show Toolbar": {
+        "acquire": false,
+        "roles": [
+          "Authenticated"
+        ]
+      },
+      "plone.resource: Export ZIP file": {
+        "acquire": false,
+        "roles": [
+          "Manager"
+        ]
+      },
+      "plone.resourceeditor: Manage Sources": {
+        "acquire": false,
+        "roles": [
+          "Manager",
+          "Site Administrator"
+        ]
+      }
+    }
+  },
   "local_roles": {
+    "52ef0616281d42d39d03165308342922": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
     "a58ccead718140c1baa98d43595fc3e6": {
       "local_roles": {
         "admin": [
@@ -18,6 +103,41 @@
       }
     },
     "a720393b3c0240e5bd27c43fcd2cfd1e": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "b13ac6b6ae3342cc92a1db11073c181d": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "d0d09b46bcc04110a7ccee841446ba63": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "d8f8f422b490403597515aeaba0fc994": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "e0f5e14811d04fe580ede50b0a97fa16": {
+      "local_roles": {
+        "admin": [
+          "Owner"
+        ]
+      }
+    },
+    "fc2e60e67e6c498c868567975db5d2f9": {
       "local_roles": {
         "admin": [
           "Owner"
@@ -33,8 +153,14 @@
     }
   },
   "ordering": {
+    "52ef0616281d42d39d03165308342922": 44,
     "a58ccead718140c1baa98d43595fc3e6": 0,
-    "a720393b3c0240e5bd27c43fcd2cfd1e": 42
+    "a720393b3c0240e5bd27c43fcd2cfd1e": 41,
+    "b13ac6b6ae3342cc92a1db11073c181d": 42,
+    "d0d09b46bcc04110a7ccee841446ba63": 45,
+    "d8f8f422b490403597515aeaba0fc994": 46,
+    "e0f5e14811d04fe580ede50b0a97fa16": 47,
+    "fc2e60e67e6c498c868567975db5d2f9": 43
   },
   "relations": []
 }

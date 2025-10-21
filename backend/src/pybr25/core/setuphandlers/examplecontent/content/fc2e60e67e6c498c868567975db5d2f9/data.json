@@ -1,0 +1,39 @@
+{
+  "@id": "/logo-seringal-topo.png",
+  "@type": "Image",
+  "UID": "fc2e60e67e6c498c868567975db5d2f9",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2025-10-21T18:39:50+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": null,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "logo-seringal-topo.png",
+  "image": {
+    "blob_path": "fc2e60e67e6c498c868567975db5d2f9/image/logo-seringal-topo.png",
+    "content-type": "image/png",
+    "filename": "logo-seringal-topo.png",
+    "height": 104,
+    "size": 14837,
+    "width": 376
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2025-10-21T18:39:50+00:00",
+  "review_state": null,
+  "rights": "",
+  "subjects": [],
+  "title": "logo-seringal-topo.png",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}

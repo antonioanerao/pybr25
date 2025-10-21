@@ -1,0 +1,39 @@
+{
+  "@id": "/seringallab-sobrenos-1.png",
+  "@type": "Image",
+  "UID": "e0f5e14811d04fe580ede50b0a97fa16",
+  "allow_discussion": null,
+  "contributors": [],
+  "created": "2025-10-21T18:54:09+00:00",
+  "creators": [
+    "admin"
+  ],
+  "description": "",
+  "effective": null,
+  "expires": null,
+  "exportimport.constrains": {},
+  "exportimport.conversation": [],
+  "id": "seringallab-sobrenos-1.png",
+  "image": {
+    "blob_path": "e0f5e14811d04fe580ede50b0a97fa16/image/seringallab-sobrenos.png",
+    "content-type": "image/png",
+    "filename": "seringallab-sobrenos.png",
+    "height": 480,
+    "size": 475976,
+    "width": 474
+  },
+  "is_folderish": false,
+  "language": "##DEFAULT##",
+  "layout": "image_view",
+  "lock": {},
+  "modified": "2025-10-21T18:54:09+00:00",
+  "review_state": null,
+  "rights": "",
+  "subjects": [],
+  "title": "seringallab-sobrenos.png",
+  "type_title": "Image",
+  "version": "current",
+  "workflow_history": {},
+  "working_copy": null,
+  "working_copy_of": null
+}
